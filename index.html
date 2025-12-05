@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Archivos en Electron</title>
+</head>
+
+<body>
+    <div>
+        <h1>Gestor de Archivos (Node.js FS)</h1>
+        <div>
+            <h2>Guardar un Archivo Nuevo</h2>
+            <p>Puedes escribir texto directamente o seleccionar un archivo (imagen, PDF, MP3, etc.).</p>
+
+            <label>Contenido de Texto:</label><br>
+            <textarea id="fileContent" placeholder="Escribe algo aquí para guardarlo como .txt..." rows="4" style="width: 90%;"></textarea><br><br>
+            
+            <input type="file" id="fileInput" accept="image/*,.pdf,.mp3,.txt" style="display: none;">
+            <button onclick="selectFile()">Seleccionar Archivo (Imagen, PDF, MP3...)</button>
+            <span id="selectedFileName"></span>
+            <br><br>
+            
+            <button onclick="saveToFS()">Guardar Archivo</button>
+        </div>
+    </div>
+
+    <script src="./renderer.js"></script>
+</body>
+
+</html>
